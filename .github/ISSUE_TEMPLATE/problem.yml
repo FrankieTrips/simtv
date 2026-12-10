@@ -1,0 +1,48 @@
+name: Something's not working
+description: Tell us what went wrong in SimTV
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Please **don't paste SimTV's problem report here**: it names your drivers. We'll ask for it if we need it.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead. A screenshot helps a lot.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SimTV version
+      description: Phone › Settings › About SimTV (for example 1.0.0)
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Which game?
+      multiple: true
+      options:
+        - iRacing
+        - BeamNG.drive / BeamMP
+        - rFactor 2
+        - Assetto Corsa EVO
+        - A game through SimHub
+        - Not about a game
+  - type: dropdown
+    id: setup
+    attributes:
+      label: How is it set up?
+      options:
+        - The TV app on its own PC
+        - The TV app on my sim rig (the TV is a second screen)
+        - Casting to a Chromecast / TV
+        - Not sure
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: For example Windows 11 24H2
